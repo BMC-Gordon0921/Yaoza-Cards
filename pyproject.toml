@@ -1,0 +1,11 @@
+[project]
+name = "yaozacards"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[all]>=0.139.0",
+    "openpyxl>=3.1.5",
+    "python-docx>=1.2.0",
+]
